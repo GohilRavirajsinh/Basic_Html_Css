@@ -1,0 +1,166 @@
+<!--Internal css has 3 type of Blog!
+
+Explicit, Tag Blog or Implicit Blog  (its call automatically no need to call)-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal Css Example</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            width: 100%;
+            height: 50px;
+            background-color: brown;
+            text-align: center;
+            color: white;
+            font-size: 20px;
+            float: left;
+        }
+
+        .container {
+            width: 100%;
+            height: 800px;
+            display: flex;
+        }
+
+        .left {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        section {
+            flex: 1;
+            width: 100%;
+            height: 400px;
+            background-color: cadetblue;
+            text-align: center;
+        }
+
+        article {
+            flex: 1;
+            width: 100%;
+            height: 400px;
+            background-color: darkgoldenrod;
+            text-align: center;
+        }
+
+        aside {
+            width: 50%;
+            height: 800px;
+            background-color: coral;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 50px;
+        }
+
+        .classname1 {
+            /*indipendent blog*/
+            color: blue;
+            font-size: 35px;
+        }
+
+        .classname2 {
+            /*indipendent blog*/
+            color: red;
+            font-size: 35px;
+        }
+
+        div div div .p {
+            /*Nested*/
+            color: blueviolet;
+            font-size: 30px;
+        }
+
+        div div .p {
+            color: crimson;
+            font-size: 30px;
+        }
+
+        div .p {
+            color: cornflowerblue;
+            font-size: 30px;
+        }
+
+        .p {
+            color: black;
+            font-size: 30px;
+        }
+
+        #heading {
+            /* Hash Blog (Using rare case)*/
+            font-size: 40px;
+            font-weight: bolder;
+            color: crimson;
+        }
+
+        .header,
+        .footer {
+            /*Multiple*/
+            width: 100%;
+            background-color: blueviolet;
+            text-align: center;
+            color: white;
+            font-size: 40px;
+            float: left;
+            clear: left;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <p>This is Header</p>
+    </header>
+
+    <!-- For Create a Navigation Bar -->
+    <nav>
+        <p>This is Navigation bar</p>
+    </nav>
+
+    <div class="container">
+        <div class="left">
+            <section>
+                <p id="heading">This is Section Tag</p>
+                <p class="classname1">Independent Css Example</p>
+                <p class="classname2">Independent Css Example</p>
+            </section>
+
+            <!-- For Writing a Artical -->
+            <article>
+                <div>
+                    <div>
+                        <div>
+                            <p style="font-size: 40px;">This is Artical Tag</p>
+                            <p class="p">Krishnay Vasudevay</p>
+                        </div>
+                        <p class="p">Harye Parmatmne</p>
+                    </div>
+                    <p class="p">Pranat: Kleshnashay</p>
+                </div>
+                <p class="p">Govinday Namo Namah:</p>
+            </article>
+        </div>
+
+        <!-- For writing side part -->
+        <aside>
+            <p>This is Aside Tag</p>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <p>This is Footer</p>
+    </footer>
+</body>
+
+</html>

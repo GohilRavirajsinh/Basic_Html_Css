@@ -1,0 +1,59 @@
+@media (max-width:320px){
+    
+header {
+    height: 100px;
+    background-color: burlywood;
+}
+
+header h1{
+    color: black;
+    text-align: center;
+    font-size: smaller;
+}
+
+section {
+    height: 500px;
+}
+
+.part {
+    height: 50%;
+    background-color: darkolivegreen;
+    border: 1px solid red;
+}
+
+footer {
+    height: 50px;
+    background-color: burlywood;
+}
+}
+
+@media(min-width:321px){
+    
+header {
+    height: 100px;
+    background-color: burlywood;
+}
+
+header h1{
+    color: black;
+    text-align: center;
+    font-size: large;
+}
+
+section {
+    height: 500px;
+}
+
+.part {
+    float: left;
+    width: 49%;
+    height: 100%;
+    background-color: darkolivegreen;
+    border: 1px solid red;
+}
+
+footer {
+    height: 50px;
+    background-color: burlywood;
+}
+}
